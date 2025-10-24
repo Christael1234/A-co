@@ -1,0 +1,353 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Book a Delivery - A&Co Logistics</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="booking-styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Montserrat:wght@400;500;600;700;800;900&family=Lato:wght@300;400;700;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <a href="index.html">
+                    <h2>A&Co <span>Logistics</span></h2>
+                </a>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="index.html#about">About</a></li>
+                <li><a href="index.html#services">Services</a></li>
+                <li><a href="index.html#testimonials">Testimonials</a></li>
+                <li><a href="index.html#contact">Contact</a></li>
+                <li><a href="booking.html" class="active">Book Delivery</a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Booking Hero Section -->
+    <section class="booking-hero">
+        <div class="booking-background">
+            <div class="delivery-animation">
+                <div class="delivery-truck">
+                    <i class="fas fa-truck"></i>
+                </div>
+                <div class="route-line"></div>
+                <div class="map-pins">
+                    <div class="pin pin-1"></div>
+                    <div class="pin pin-2"></div>
+                    <div class="pin pin-3"></div>
+                    <div class="pin pin-4"></div>
+                </div>
+            </div>
+            
+            <!-- Additional Logistics Animations -->
+            <div class="package-icons">
+                <div class="package package-1"></div>
+                <div class="package package-2"></div>
+                <div class="package package-3"></div>
+                <div class="package package-4"></div>
+            </div>
+            
+            <div class="conveyor-belt"></div>
+            
+            <div class="warehouse-icons">
+                <div class="warehouse warehouse-1">
+                    <i class="fas fa-warehouse"></i>
+                </div>
+                <div class="warehouse warehouse-2">
+                    <i class="fas fa-building"></i>
+                </div>
+                <div class="warehouse warehouse-3">
+                    <i class="fas fa-industry"></i>
+                </div>
+            </div>
+            
+            <div class="delivery-routes">
+                <div class="route-path route-path-1"></div>
+                <div class="route-path route-path-2"></div>
+                <div class="route-path route-path-3"></div>
+            </div>
+        </div>
+        <div class="booking-hero-content">
+            <h1 class="booking-title">
+                Book Your <span class="highlight">Delivery</span>
+            </h1>
+            <p class="booking-subtitle">
+                Get started with our reliable logistics solutions. Fill out the form below and we'll handle the rest.
+            </p>
+        </div>
+    </section>
+
+    <!-- Booking Form Section -->
+    <section class="booking-form-section">
+        <div class="container">
+            <div class="form-container">
+                <div class="form-header">
+                    <h2>Delivery Information</h2>
+                    <p>Please provide the following details to process your delivery request</p>
+                </div>
+
+                <form id="deliveryForm" class="delivery-form" action="https://formspree.io/f/mblprjnd" method="POST">
+                    <!-- Hidden inputs for Formspree -->
+                    <input type="hidden" name="_subject" value="New Delivery Booking Request">
+                    <input type="hidden" name="_next" value="booking.html?success=true">
+                    <input type="hidden" name="_captcha" value="false">
+                    
+                    <!-- Progress Indicator -->
+                    <div class="form-progress">
+                        <div class="progress-step active" data-step="1">
+                            <div class="step-number">1</div>
+                            <span>Personal Info</span>
+                        </div>
+                        <div class="progress-step" data-step="2">
+                            <div class="step-number">2</div>
+                            <span>Package Details</span>
+                        </div>
+                        <div class="progress-step" data-step="3">
+                            <div class="step-number">3</div>
+                            <span>Delivery Options</span>
+                        </div>
+                        <div class="progress-step" data-step="4">
+                            <div class="step-number">4</div>
+                            <span>Review & Submit</span>
+                        </div>
+                    </div>
+
+                    <!-- Step 1: Personal Information -->
+                    <div class="form-step active" data-step="1">
+                        <h3>Personal Information</h3>
+                        <div class="form-grid">
+                            <div class="form-group">
+                                <label for="firstName">First Name *</label>
+                                <input type="text" id="firstName" name="firstName" required>
+                                <div class="input-animation"></div>
+                            </div>
+                            <div class="form-group">
+                                <label for="lastName">Last Name *</label>
+                                <input type="text" id="lastName" name="lastName" required>
+                                <div class="input-animation"></div>
+                            </div>
+                            <div class="form-group">
+                                <label for="email">Email Address *</label>
+                                <input type="email" id="email" name="email" required>
+                                <div class="input-animation"></div>
+                            </div>
+                            <div class="form-group">
+                                <label for="phone">Phone Number *</label>
+                                <input type="tel" id="phone" name="phone" required>
+                                <div class="input-animation"></div>
+                            </div>
+                            <div class="form-group">
+                                <label for="company">Company Name</label>
+                                <input type="text" id="company" name="company">
+                                <div class="input-animation"></div>
+                            </div>
+                            <div class="form-group">
+                                <label for="accountType">Account Type</label>
+                                <select id="accountType" name="accountType">
+                                    <option value="individual">Individual</option>
+                                    <option value="business">Business</option>
+                                    <option value="enterprise">Enterprise</option>
+                                </select>
+                                <div class="input-animation"></div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Step 2: Package Details -->
+                    <div class="form-step" data-step="2">
+                        <h3>Package Information</h3>
+                        <div class="form-grid">
+                            <div class="form-group">
+                                <label for="packageType">Package Type *</label>
+                                <select id="packageType" name="packageType" required>
+                                    <option value="">Select Package Type</option>
+                                    <option value="document">Document</option>
+                                    <option value="parcel">Parcel</option>
+                                    <option value="freight">Freight</option>
+                                    <option value="fragile">Fragile</option>
+                                    <option value="hazardous">Hazardous</option>
+                                </select>
+                                <div class="input-animation"></div>
+                            </div>
+                            <div class="form-group">
+                                <label for="weight">Weight (kg) *</label>
+                                <input type="number" id="weight" name="weight" step="0.1" min="0.1" required>
+                                <div class="input-animation"></div>
+                            </div>
+                            <div class="form-group">
+                                <label for="dimensions">Dimensions (L x W x H cm)</label>
+                                <div class="dimensions-input">
+                                    <input type="number" name="length" placeholder="Length" step="0.1" min="0">
+                                    <span>x</span>
+                                    <input type="number" name="width" placeholder="Width" step="0.1" min="0">
+                                    <span>x</span>
+                                    <input type="number" name="height" placeholder="Height" step="0.1" min="0">
+                                </div>
+                                <div class="input-animation"></div>
+                            </div>
+                            <div class="form-group">
+                                <label for="value">Declared Value ($)</label>
+                                <input type="number" id="value" name="value" step="0.01" min="0">
+                                <div class="input-animation"></div>
+                            </div>
+                            <div class="form-group full-width">
+                                <label for="description">Package Description</label>
+                                <textarea id="description" name="description" rows="3" placeholder="Describe the contents of your package"></textarea>
+                                <div class="input-animation"></div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Step 3: Delivery Options -->
+                    <div class="form-step" data-step="3">
+                        <h3>Delivery Details</h3>
+                        <div class="form-grid">
+                            <div class="form-group">
+                                <label for="pickupDate">Pickup Date *</label>
+                                <input type="date" id="pickupDate" name="pickupDate" required>
+                                <div class="input-animation"></div>
+                            </div>
+                            <div class="form-group">
+                                <label for="pickupTime">Pickup Time *</label>
+                                <select id="pickupTime" name="pickupTime" required>
+                                    <option value="">Select Time</option>
+                                    <option value="09:00">9:00 AM</option>
+                                    <option value="10:00">10:00 AM</option>
+                                    <option value="11:00">11:00 AM</option>
+                                    <option value="12:00">12:00 PM</option>
+                                    <option value="13:00">1:00 PM</option>
+                                    <option value="14:00">2:00 PM</option>
+                                    <option value="15:00">3:00 PM</option>
+                                    <option value="16:00">4:00 PM</option>
+                                    <option value="17:00">5:00 PM</option>
+                                </select>
+                                <div class="input-animation"></div>
+                            </div>
+                            <div class="form-group">
+                                <label for="deliveryType">Delivery Type *</label>
+                                <select id="deliveryType" name="deliveryType" required>
+                                    <option value="">Select Delivery Type</option>
+                                    <option value="standard">Standard (3-5 days)</option>
+                                    <option value="express">Express (1-2 days)</option>
+                                    <option value="overnight">Overnight</option>
+                                    <option value="same-day">Same Day</option>
+                                </select>
+                                <div class="input-animation"></div>
+                            </div>
+                            <div class="form-group">
+                                <label for="specialInstructions">Special Instructions</label>
+                                <textarea id="specialInstructions" name="specialInstructions" rows="2" placeholder="Any special handling requirements"></textarea>
+                                <div class="input-animation"></div>
+                            </div>
+                        </div>
+
+                        <div class="address-section">
+                            <h4>Pickup Address</h4>
+                            <div class="form-grid">
+                                <div class="form-group">
+                                    <label for="pickupAddress">Street Address *</label>
+                                    <input type="text" id="pickupAddress" name="pickupAddress" required>
+                                    <div class="input-animation"></div>
+                                </div>
+                                <div class="form-group">
+                                    <label for="pickupCity">City *</label>
+                                    <input type="text" id="pickupCity" name="pickupCity" required>
+                                    <div class="input-animation"></div>
+                                </div>
+                                <div class="form-group">
+                                    <label for="pickupState">State/Province *</label>
+                                    <input type="text" id="pickupState" name="pickupState" required>
+                                    <div class="input-animation"></div>
+                                </div>
+                                <div class="form-group">
+                                    <label for="pickupZip">ZIP/Postal Code *</label>
+                                    <input type="text" id="pickupZip" name="pickupZip" required>
+                                    <div class="input-animation"></div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="address-section">
+                            <h4>Delivery Address</h4>
+                            <div class="form-grid">
+                                <div class="form-group">
+                                    <label for="deliveryAddress">Street Address *</label>
+                                    <input type="text" id="deliveryAddress" name="deliveryAddress" required>
+                                    <div class="input-animation"></div>
+                                </div>
+                                <div class="form-group">
+                                    <label for="deliveryCity">City *</label>
+                                    <input type="text" id="deliveryCity" name="deliveryCity" required>
+                                    <div class="input-animation"></div>
+                                </div>
+                                <div class="form-group">
+                                    <label for="deliveryState">State/Province *</label>
+                                    <input type="text" id="deliveryState" name="deliveryState" required>
+                                    <div class="input-animation"></div>
+                                </div>
+                                <div class="form-group">
+                                    <label for="deliveryZip">ZIP/Postal Code *</label>
+                                    <input type="text" id="deliveryZip" name="deliveryZip" required>
+                                    <div class="input-animation"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Step 4: Review & Submit -->
+                    <div class="form-step" data-step="4">
+                        <h3>Review Your Information</h3>
+                        <div class="review-section">
+                            <div class="review-card">
+                                <h4>Personal Information</h4>
+                                <div class="review-content" id="personalReview"></div>
+                            </div>
+                            <div class="review-card">
+                                <h4>Package Details</h4>
+                                <div class="review-content" id="packageReview"></div>
+                            </div>
+                            <div class="review-card">
+                                <h4>Delivery Information</h4>
+                                <div class="review-content" id="deliveryReview"></div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Form Navigation -->
+                    <div class="form-navigation">
+                        <button type="button" id="prevBtn" class="btn-secondary" style="display: none;">Previous</button>
+                        <button type="button" id="nextBtn" class="btn-primary">Next</button>
+                        <button type="submit" id="submitBtn" class="btn-primary" style="display: none;">Submit Booking</button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Success Message -->
+    <div id="successMessage" class="success-message" style="display: none;">
+        <div class="success-content">
+            <div class="success-icon">
+                <i class="fas fa-check-circle"></i>
+            </div>
+            <h3>Booking Submitted Successfully!</h3>
+            <p>Thank you for choosing A&Co Logistics. We'll contact you shortly to confirm your delivery details.</p>
+            <button class="btn-primary" onclick="location.href='index.html'">Return to Home</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+    <script src="booking-script.js"></script>
+</body>
+</html>
